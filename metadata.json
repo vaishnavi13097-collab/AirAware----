@@ -1,0 +1,6 @@
+{
+  "name": "AirAware",
+  "description": "Smart air quality monitoring, 4-day pollution forecasting, contributing factor analysis, and personalized health risk advisories.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
